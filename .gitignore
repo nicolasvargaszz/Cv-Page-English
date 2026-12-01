@@ -1,0 +1,5 @@
+pass.txt
+pass.txt.pub
+*.pem
+id_*
+.DS_Store
